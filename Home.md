@@ -1,6 +1,6 @@
 run
 
-(select a camera and)
+(select a camera which has a image plane)
 
 import minimap; minimap.Run()
 
@@ -14,4 +14,3 @@ right click : zoom in/out
 
 =============================
 support horizon, vertical fit. (0.2.0)
-
