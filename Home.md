@@ -1,14 +1,17 @@
-Welcome to the minimap wiki!
-
-running
+run
 
 (select a camera and)
-import minimap
-minimap.Run()
+
+import minimap; minimap.Run()
+
+
+
+=============================
 
 left click :  move point
+
 right click : zoom in/out
 
-
-this version support only horizon, vertical fit.
+=============================
+support horizon, vertical fit. (0.2.0)
 
