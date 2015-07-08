@@ -8,9 +8,9 @@ import minimap; minimap.Run()
 
 =============================
 
-left click :  move point
+mouse left button :  move point
 
-right click : zoom in/out
+mouse left right : zoom in/out
 
 =============================
 support horizon, vertical fit. (0.2.0)
