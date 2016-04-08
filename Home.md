@@ -1,14 +1,14 @@
-<download>
+download :
 https://github.com/sol-ansano-kim/minimap/archive/master.zip
-***
 
 
 
-<installation>
+
+installation :
 copy minimap directory to <document directory>/maya/scripts
 
 
-<run>
+run :
 
 (select a camera which has a image plane)
 
