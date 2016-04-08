@@ -1,3 +1,6 @@
+copy minimap directory to <document directory>/maya/scripts
+
+
 run
 
 (select a camera which has a image plane)
@@ -10,7 +13,7 @@ import minimap; minimap.Run()
 
 mouse left button :  move point
 
-mouse left right : zoom in/out
+mouse right button: zoom in/out
 
 =============================
 v0.3.0
