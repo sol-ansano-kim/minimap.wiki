@@ -5,7 +5,8 @@ https://github.com/sol-ansano-kim/minimap/archive/master.zip
 
 
 installation :
-copy minimap directory to <document directory>/maya/scripts
+copy minimap directory to 
+-- document directory --/maya/scripts
 
 
 run :
